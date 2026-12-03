@@ -6,7 +6,7 @@ The San Diego Zoo is planned for December 25, the USS Midway for December 26, an
 
 **Live site:** [https://sr1karpk150.github.io/Sandiegoza/](https://sr1karpk150.github.io/Sandiegoza/)
 
-The site includes a day-by-day itinerary, embedded San Diego photography, an interactive local map, booked hotel details and dining ideas, official reference links, and a booking checklist that saves on the current device. The text and photos work offline after the HTML file is saved; map tiles and linked sites require internet access.
+The site includes a day-by-day itinerary with quick day cards, embedded San Diego photography, Indian dining options with restaurant links, booked hotel and CityPASS details, a weather panel, official reference links, and a booking checklist that saves on the current device. The text and photos work offline after the HTML file is saved; linked sites require internet access. Each stop has an external Google Maps link for directions.
 
 ## File
 
