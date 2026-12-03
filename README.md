@@ -1,6 +1,6 @@
 # Sandiegoza
 
-A four-day Phoenix → San Diego → Phoenix Christmas road-trip guide for **December 24–27, 2026**.
+A five-day Phoenix → San Diego → Phoenix Christmas road-trip guide for **December 24–28, 2026**.
 
 **Live site:** [https://sr1karpk150.github.io/Sandiegoza/](https://sr1karpk150.github.io/Sandiegoza/)
 
