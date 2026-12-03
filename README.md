@@ -6,12 +6,9 @@ A four-day Phoenix → San Diego → Phoenix Christmas road-trip guide for **Dec
 
 The site includes a day-by-day itinerary, embedded San Diego photography, an interactive local map, lodging and dining ideas, official reference links, and a booking checklist that saves on the current device. The text and photos work offline after the HTML file is saved; map tiles and linked sites require internet access.
 
-## Files
+## File
 
-- `index.html` — GitHub Pages entry point and self-contained page.
-- `site-template.html`, `build.py`, `photo-source/`, `vendor/` — editable source used to regenerate `index.html`.
-
-To rebuild, install `requests` and `Pillow`, then run `python build.py`. The `vendor` scripts provide the map, reminder, and accessible tab behavior. Photo credits and license links are in the page footer.
+`index.html` is the complete, self-contained GitHub Pages site. Photo credits and license links are in the page footer.
 
 ## Planning note
 
