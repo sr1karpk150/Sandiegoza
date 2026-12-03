@@ -14,4 +14,4 @@ The site includes a day-by-day itinerary, embedded San Diego photography, an int
 
 ## Planning note
 
-Schedules, prices, weather, and availability can change. Check official venue pages and road conditions before booking or traveling. The page was researched on December 2, 2026.
+Schedules, prices, weather, and availability can change. Check official venue pages and road conditions before booking or traveling. The page was researched on December 3, 2026.
