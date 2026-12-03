@@ -72,5 +72,4 @@ template = template.replace('/*__TRIP__*/', json.dumps(trip, ensure_ascii=False)
 for name in ('coast', 'coronado', 'balboa', 'midway', 'cabrillo'):
     template = template.replace(f'__PHOTO_{name.upper()}__', data_image(name))
 (ROOT / 'index.html').write_text(template, encoding='utf-8')
-(ROOT / 'Sandiegoza.html').write_text(template, encoding='utf-8')
 print('Built index.html:', (ROOT / 'index.html').stat().st_size, 'bytes')

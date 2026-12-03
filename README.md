@@ -9,8 +9,7 @@ The site includes a day-by-day itinerary, embedded San Diego photography, an int
 ## Files
 
 - `index.html` — GitHub Pages entry point and self-contained page.
-- `Sandiegoza.html` — identical standalone copy for opening locally.
-- `site-template.html`, `build.py`, `photo-source/`, `vendor/` — editable source used to regenerate both HTML files.
+- `site-template.html`, `build.py`, `photo-source/`, `vendor/` — editable source used to regenerate `index.html`.
 
 To rebuild, install `requests` and `Pillow`, then run `python build.py`. The `vendor` scripts provide the map, reminder, and accessible tab behavior. Photo credits and license links are in the page footer.
 
