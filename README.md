@@ -1,8 +1,8 @@
 # Sandiegoza
 
-A Phoenix → San Diego → Phoenix Christmas road-trip guide for **December 23–28, 2026**. Drive in on the evening of December 23, then enjoy five sightseeing days and return on December 28.
+A Phoenix → San Diego → Phoenix Christmas road-trip guide for **December 23–27, 2026**. Drive in on the evening of December 23, then enjoy four sightseeing days and start the return drive after SeaWorld on December 27, reaching Phoenix early December 28.
 
-SeaWorld is planned for December 24, the San Diego Zoo for December 25, and the USS Midway for December 26. Check each attraction's holiday hours before booking.
+The San Diego Zoo is planned for December 25, the USS Midway for December 26, and SeaWorld for December 27. Book four hotel nights: check in December 23 and check out December 27. Check each attraction's holiday hours before booking.
 
 **Live site:** [https://sr1karpk150.github.io/Sandiegoza/](https://sr1karpk150.github.io/Sandiegoza/)
 
