@@ -2,11 +2,11 @@
 
 A Phoenix → San Diego → Phoenix Christmas road-trip guide for **December 23–27, 2026**. Drive in on the evening of December 23, then enjoy four sightseeing days and start the return drive after SeaWorld on December 27, reaching Phoenix early December 28.
 
-The San Diego Zoo is planned for December 25, the USS Midway for December 26, and SeaWorld for December 27. Book four hotel nights: check in December 23 and check out December 27. Check each attraction's holiday hours before booking.
+The San Diego Zoo is planned for December 25, the USS Midway for December 26, and SeaWorld for December 27. Hotel booked: Wyndham Garden San Diego near SeaWorld, 3737 Sports Arena Boulevard, San Diego, CA 92110, for four nights (check in December 23, check out December 27). Confirm late check-in if the December 23 drive may put arrival after 11:30 PM California time, and check that the reservation lists all three adults. Check each attraction's holiday hours before booking.
 
 **Live site:** [https://sr1karpk150.github.io/Sandiegoza/](https://sr1karpk150.github.io/Sandiegoza/)
 
-The site includes a day-by-day itinerary, embedded San Diego photography, an interactive local map, lodging and dining ideas, official reference links, and a booking checklist that saves on the current device. The text and photos work offline after the HTML file is saved; map tiles and linked sites require internet access.
+The site includes a day-by-day itinerary, embedded San Diego photography, an interactive local map, booked hotel details and dining ideas, official reference links, and a booking checklist that saves on the current device. The text and photos work offline after the HTML file is saved; map tiles and linked sites require internet access.
 
 ## File
 
